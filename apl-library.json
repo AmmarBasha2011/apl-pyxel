@@ -1,18 +1,19 @@
 {
-  "name": "pyxel",
-  "version": "1.0.0",
-  "title": "مكتبة pyxel للغة APL",
-  "description": "محرك ألعاب ريترو. كلمات عربية للغة APL تلف حزمة pyxel.",
-  "entry": "pyxel_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyxel"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyxel"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyxel"
+ "name": "pyxel",
+ "version": "1.0.0",
+ "title": "مكتبة pyxel للغة APL",
+ "description": "محرك ألعاب ريترو. كلمات عربية للغة APL تلف حزمة pyxel.",
+ "entry": "pyxel_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyxel"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyxel"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyxel",
+ "package": "pyxel"
 }
